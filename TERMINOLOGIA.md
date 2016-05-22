@@ -1,6 +1,6 @@
 TERMINOLOGÍA DE ACE OF SPADES:
 
- A
+A
 Ace
 Cuando todos los miembros de un equipo son eliminados.
 
@@ -14,7 +14,7 @@ Jugador que tiene la capacidad eliminar rapidamente a sus enemigos.
 Asistencia
 Ayudar a un aliado a eliminar a un enemigo.
 
- B
+B
 Back: Retirarse en direccion a la base aliada o buscando alejarse del enemigo.
 
 Babysit (Niñera)
@@ -48,7 +48,7 @@ Un defecto no intencional en las mecanicas del juego.
 Burst
 Una gran cantidad de daño causado en muy poco tiempo.
 
- C
+C
 Cait
 
 Cap
@@ -72,7 +72,7 @@ Arreglar una emboscada como respuesta inmediata a otra emboscada de los enemigos
 Counter jungle / Contra Jungla
 Asesinar jugadores en la jungla del equipo enemigo
 
- D
+D
 D / Def
 Defender: proteger la maleta o base atacando agresivamente.
 
@@ -85,9 +85,9 @@ Acosar a un objetivo determinado en un area altamente peligrosa, tipicamente, al
 Duellist
 Un jugador que destaca combatiendo enemigos de a uno por vez.
 
- E
+E
 
- F
+F
 FFS
 For fuck's sake. Una expresion de enojo y frustracion.
 
@@ -97,7 +97,7 @@ Dirigir los esfuerzos de un equipo hacia asesinar un objetivo especifico.
 Forced teamfight
 Cuando un equipo intenta tomar un objetivo a como de lugar, obligando al enemigo a forzar una batalla para detenerlos.
 
- G
+G
 Game throw
 Tirar el juego; cuando el equipo que lleva una ventaja comete uno o varios errores que hace que pierdan esa ventaja, o toda la partida.
 
@@ -119,7 +119,7 @@ Buena suerte ("Good Luck").
 GLHF
 Buena suerte ("Good Luck"); Diviértanse ("Have Fun").
 
- H
+H
 Harass
 Presionar al rival causándole daño, mientras se evita recibirlo a cambio.
 
@@ -138,14 +138,14 @@ Health Points- Puntos de vida. También se puede traducir como Hit Points o Punt
 Hypercarry
 jugador que es extremadamente débil
 
- I
+I
 Inc / Incoming
 Advertencia usada para advertir a un jugador que uno o más enemigos van en su dirección, para que se cuide ante un muy posible gank.
 
 Invade
 Ir al territorio enemigo, particularmente a su jungla, buscando robar la maleta enemiga.
 
- J
+J
 Juke
 El acto de esquivar habilidades enemigas.
 
@@ -155,7 +155,7 @@ Espacios poblados por arboles.
 Jungling
 Eliminar enemigos en la jungla.
 
- K
+K
 Kill lane
 Combinación de dos jugadores cuyo propósito específico es eliminar a los dos jugadores enemigos.
 
@@ -171,7 +171,7 @@ Alejarse de un jugador enemigo mientras se lo ataca continuamente.
 KS
 Kill Steal: Dejar que un jugador esté a punto de eliminar a un enemigo y tu lo matas en vez hacerlo el.
 
- L
+L
 Lag
 Reducción de la velocidad de respuesta.
 
@@ -184,7 +184,7 @@ Los caminos por donde circulan los aliados y enemigos.
 LOL
 Laughing out loud - Riendo a carcajadas.
 
- M
+M
 Map (Mapa)
 Lugar donde los jugadores luchan entre ellos.
 
@@ -194,7 +194,7 @@ Medio.
 Marksman (Tirador)
 Jugadores que causan daño mediante el lanzamiento de proyectiles.
 
- N
+N
 N1
 Nice One - Sinónimo de "Bien Hecho"
 
@@ -210,11 +210,11 @@ Normal game
 NPC
 Non-Player Character - Personaje no controlado por un jugador.
 
- O
+O
 OMW
 On My Way - "Voy en camino"
 
- P
+P
 Penta
 Pentakill: Eliminar a los cinco jugadores enemigos seguido.
 
@@ -236,14 +236,14 @@ Jugada de muy alto riesgo.
 Push
 Avanzar rápidamente por un camino, matando a los jugadores enemigos.
 
- Q
+Q
 QQ
 Representa a un par de ojos llorosos. Hace referencia al jugador quejoso.
 
 Quadra kill
 Asesinato Cuádruple: Eliminar a cuatro enemigos en muy poco tiempo.
 
- R
+R
 Rage
 Acción de insultar a sus compañeros durante la partida.
 
@@ -265,7 +265,7 @@ Riendo.
 Root
 Agotamiento de balas,cubos y bombas.
 
- S
+S
 Scrim
 Scrimmage: Dos clanes compiten entre ellos para divertirse en una partida.
 
@@ -291,7 +291,7 @@ Campeón fácilmente eliminable dada su poca defensa o vida.
 Synergy
 Cuán bien pueden dos o más campeones trabajar juntos.
 
- T
+T
 Taunt
 Una debilitación que obliga al objetivo a atacar a quien la lanza.
 
@@ -304,13 +304,13 @@ Arriba o izquierda
 Troll
 Persona que perturba a otros jugadores.
 
- U
+U
 
- V
+V
 Vision hack
 Habilidad de campeón que le permite al jugador ver a través de los objetos.
 
- W
+W
 WK
 Wardakill
 Esconderse para matar
@@ -318,11 +318,11 @@ Esconderse para matar
 Wombo combo
 Cuando un equipo mata consecutivamente a uno o más jugadores enemigos.
 
- X
+X
 
 
- Y
+Y
 
- Z
+Z
 Zone / Zoning
 Tácticas usadas para impedir que el enemigo capture la maleta.
